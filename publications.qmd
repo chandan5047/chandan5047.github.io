@@ -1,0 +1,28 @@
+---
+title: Publications
+publications: true
+route: publications.html
+description: Journal articles and graduate research by Chandan Bhattarai on agricultural risk, insurance and farm programs.
+---
+
+## Journal articles
+
+### [Risk return of forward contracting corn with crop insurance](https://doi.org/10.1002/jaa2.70040) {#corn}
+
+**Chandan Bhattarai**, A. McKenzie, H. Biram, J. Tack & A. Durand-Morat
+
+*Journal of the Agricultural and Applied Economics Association* · 2026
+
+### [Expanded farm safety net payments under the One Big Beautiful Bill Act](https://doi.org/10.1002/aepp.70120) {#payments}
+
+O. Wongpiyabovorn, T. Pongspikul, A. Plastina, A. Paudel, **C. Bhattarai** & J. Ifft
+
+*Applied Economic Perspectives and Policy* · 2026
+
+## Master's thesis
+
+[Risk-Returns of Forward Contracting Southern Row Crops with Crop Revenue Insurance](https://scholarworks.uark.edu/etd/4846/)
+
+University of Arkansas · 2023
+
+[Extension articles and policy briefs →](/extension.html)

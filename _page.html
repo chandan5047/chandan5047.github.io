@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$if(home)$Chandan Bhattarai | Agricultural Economics$else$$title$ | Chandan Bhattarai$endif$</title>
+<meta name="description" content="$description$">
+<meta property="og:type" content="website">
+<meta property="og:title" content="$title$ · Chandan Bhattarai">
+<meta property="og:description" content="$description$">
+<meta property="og:image" content="https://chandan5047.github.io/chandan.jpg">
+<meta property="og:url" content="https://chandan5047.github.io/$route$">
+<link rel="canonical" href="https://chandan5047.github.io/$route$">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Main">
+<a class="brand" href="/">Chandan Bhattarai</a>
+<div class="menu">
+<a href="/" $if(home)$aria-current="page"$endif$>Home</a>
+<a href="/research.html" $if(research)$aria-current="page"$endif$>Research</a>
+<a href="/publications.html" $if(publications)$aria-current="page"$endif$>Publications</a>
+<a href="/teaching.html" $if(teaching)$aria-current="page"$endif$>Teaching</a>
+<a href="/extension.html" $if(extension)$aria-current="page"$endif$>Extension</a>
+<a href="/cv.html" $if(vita)$aria-current="page"$endif$>CV</a>
+</div>
+</nav></header>
+<main id="main" $if(home)$class="home"$endif$>
+$if(home)$$else$<h1>$title$</h1>$endif$
+$body$
+</main>
+<footer><span>© 2026 Chandan Bhattarai</span>
+<div><a href="/about.html">About</a>
+<a href="mailto:cbhattarai@ksu.edu">Email</a>
+<a href="https://github.com/chandan5047">GitHub</a>
+<a href="https://www.researchgate.net/profile/Chandan-Bhattarai?ev=hdr_xprf">ResearchGate</a></div>
+<span>Quarto · GitHub Pages</span></footer>
+</body>
+</html>

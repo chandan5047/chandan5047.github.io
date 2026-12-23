@@ -1,83 +1,55 @@
 ---
-title: ""
-page-layout: full
+title: Agricultural Economics
+home: true
+description: Chandan Bhattarai studies farm risk, crop insurance and producer decisions at Kansas State University.
 ---
 
-::: {.hero}
-::: {.grid}
+::: {.profile}
+<img class="portrait" src="/chandan.jpg" width="460" height="460" alt="Chandan Bhattarai">
 
-::: {.g-col-12 .g-col-md-4 .text-center}
-![](https://avatars.githubusercontent.com/u/79144161?v=4){.hero-photo}
-:::
-
-::: {.g-col-12 .g-col-md-8}
+::: {.bio}
+[ Kansas State University ]{.institution}
 
 # Chandan Bhattarai
 
-<div class="subtitle">
-Ph.D. Candidate in Agricultural Economics · Kansas State University
-</div>
+[Ph.D. Candidate in Agricultural Economics]{.role}
 
-My research lies at the intersection of **production economics, risk and uncertainty, and farm finance**, with applications to crop insurance, agricultural policy, climate risk, and farm investment decisions.
+I study how farmers make production and investment decisions under uncertainty, and how crop insurance, contracts and agricultural policy shape those choices. [More about me](/about.html)
 
-I study the risks agricultural producers face, their preferences toward those risks, and the incentives created by markets and government programs. My work combines economic theory, econometric methods, simulation, and statistical learning to understand producer behavior and inform agricultural decision-making.
+::: {.contact}
+[Download CV](/cv/Chandan_CV%20Raff.pdf){.primary download="Chandan-Bhattarai-CV.pdf"} [cbhattarai@ksu.edu](mailto:cbhattarai@ksu.edu)
+:::
 
-<div class="hero-links">
-
-[Research](research.qmd) [Teaching](teaching.qmd) [Publications](publications.qmd) [CV](cv/index.qmd) [GitHub](https://github.com/chandan5047)
-
-</div>
-
+::: {.profiles}
+[Google Scholar](https://scholar.google.com/citations?user=_c1NAZwAAAAJ&hl=en) [LinkedIn](https://www.linkedin.com/in/chandanbhattarai/) [GitHub](https://github.com/chandan5047)
 :::
 :::
 :::
 
-## Research areas {.section-title}
+::: {.feature}
+[Job market paper]{.label}
 
-::: {.grid}
+::: {.paper}
+## [Estimating producer risk preferences](/research.html#preferences)
 
-::: {.g-col-12 .g-col-md-6}
-::: {.research-card}
-### Risk & uncertainty
-Producer risk preferences, stochastic production decisions, crop insurance, and farm investment under uncertainty.
+How much risk are farmers willing to take? I combine Kansas farm financial records with a model of production, consumption and investment to estimate how farmers weigh potential returns against risk.
 
-<span class="tag">Risk preferences</span>
-<span class="tag">Crop insurance</span>
-<span class="tag">Farm finance</span>
+[Read the research summary →](/research.html#preferences)
 :::
 :::
 
-::: {.g-col-12 .g-col-md-6}
-::: {.research-card}
-### Production & climate
-Yield risk, extreme heat, crop rotations, previous-crop effects, and climate-related vulnerabilities in agricultural production.
+::: {.rowline}
+## Selected research
 
-<span class="tag">Production economics</span>
-<span class="tag">Climate risk</span>
-<span class="tag">Yield distributions</span>
-:::
+- [Previous crops, wheat yield, and production risk](/research.html#wheat)
+- [Crop insurance, contracting, and moral hazard](/research.html#contracts)
+- [All research →](/research.html)
 :::
 
-::: {.g-col-12 .g-col-md-6}
-::: {.research-card}
-### Agricultural policy
-Economic incentives created by agricultural programs and their implications for producer behavior and risk management.
+::: {.rowline}
+## Publications
 
-<span class="tag">Policy analysis</span>
-<span class="tag">ARC/PLC</span>
-<span class="tag">Incentives</span>
-:::
-:::
-
-::: {.g-col-12 .g-col-md-6}
-::: {.research-card}
-### Applied methods
-Panel econometrics, causal inference, structural modeling, Monte Carlo simulation, statistical learning, and data visualization.
-
-<span class="tag">Econometrics</span>
-<span class="tag">Simulation</span>
-<span class="tag">Statistical learning</span>
-:::
-:::
-
+- [Risk return of forward contracting corn with crop insurance](/publications.html#corn)
+- [Expanded farm safety net payments under the One Big Beautiful Bill Act](/publications.html#payments)
+- [Publications and thesis →](/publications.html)
 :::

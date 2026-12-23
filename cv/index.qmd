@@ -1,14 +1,12 @@
 ---
-title: "Curriculum Vitae"
-description: "Curriculum vitae of Chandan Bhattarai"
+title: Curriculum vitae
+route: cv.html
+vita: true
+description: View or download Chandan Bhattarai’s academic CV.
 ---
 
-<p class="text-center">
-  <a class="btn btn-primary btn-lg" href="Chandan_CV%20Raff.pdf" target="_blank">
-    Download CV
-  </a>
-</p>
+::: {.contact}
+[Download CV](/cv/Chandan_CV%20Raff.pdf){.primary download="Chandan-Bhattarai-CV.pdf"} [Open PDF in a new tab](/cv/Chandan_CV%20Raff.pdf){target="_blank" rel="noopener"}
+:::
 
-<div style="position:relative;padding-bottom:129%;height:0;overflow:hidden;max-width:100%;border:1px solid #ddd;border-radius:6px;">
-  <iframe src="Chandan_CV%20Raff.pdf" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe>
-</div>
+<iframe class="cv" title="Chandan Bhattarai’s curriculum vitae" src="/cv/Chandan_CV%20Raff.pdf"></iframe>

@@ -1,4 +1,5 @@
 ---
+route: about.html
 title: "About"
 description: "About Chandan Bhattarai"
 ---
@@ -32,3 +33,4 @@ My empirical and quantitative work includes panel-data econometrics, causal infe
 ## Software
 
 **R · Python · Stata · SQL · Power BI · Microsoft Excel**
+

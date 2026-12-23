@@ -1,4 +1,6 @@
 ---
+route: teaching.html
+teaching: true
 title: "Teaching"
 description: "Teaching experience of Chandan Bhattarai"
 ---
@@ -21,6 +23,21 @@ My teaching emphasizes:
 
 I develop lectures, in-class activities, homework assignments, assessments, and supporting materials and provide individual assistance during office hours.
 
+### AGEC 120 — Introduction to Agricultural Economics and Agribusiness
+
+**Graduate teaching assistant, Spring 2025**
+
+I graded coursework, proctored exams and answered students’ questions.
+
+## University of Arkansas
+
+### AGEC 3413 — Principles of Environmental Economics
+
+**Graduate teaching assistant**
+
+I delivered lectures when the instructor was away and helped students prepare for exams.
+
 ## Teaching philosophy
 
-I aim to make quantitative tools approachable by connecting technical concepts to realistic decisions. Rather than treating software as an end in itself, I encourage students to understand the economic logic behind each calculation and to communicate results clearly.
+I aim to make quantitative tools approachable by connecting technical concepts to realistic decisions. I encourage students to understand the economic logic behind each calculation and to communicate results clearly.
+
